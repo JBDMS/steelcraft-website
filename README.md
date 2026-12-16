@@ -28,3 +28,4 @@ Double-click `index.html`.
 
 ## Use your own product photos
 Put photos in an `images` folder. In `index.html`, search for `const IMG` and set it to your files in product order, e.g. `const IMG = ["images/staircase.jpg", "images/partition.jpg", ...];` (9 entries).
+My first practice commit
